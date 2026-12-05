@@ -26,7 +26,7 @@ NixOSを使い始めてから長らく最新リリースは'26.05'のままで�
 
 前回からは状況が変わっているようで、新しく GitHub にリポジトリ（[xullul/line-linux](https://github.com/xullul/line-linux)）ができていました。これについては別の記事で解説します。
 
-今回作成した [line-linux-nix](https://github.com/canta-9142/line-linux-nix) は、'xullul/line-linux' のforkで、flake のみを追加し Nix でパッケージングしたものです。
+今回作成した [line-linux-nix](https://github.com/canta-9142/line-linux-nix) は、`xullul/line-linux` のforkで、flake のみを追加し Nix でパッケージングしたものです。
 
 以下で試せます。
 
@@ -35,7 +35,7 @@ nix run github:canta-9142/line-linux-nix -- install
 nix run github:canta-9142/line-linux-nix -- launch
 ```
 
-永続的に追加したい場合は、'packages.x86_64-linux.default' を 'environment.systemPackages' または 'home.packages' に追加してください。これは LINE のデスクトップエントリーを含みます。
+永続的に追加したい場合は、`packages.x86_64-linux.default` を `environment.systemPackages` または `home.packages` に追加してください。これは LINE のデスクトップエントリーを含みます。
 
 ## LINEのフォントがおかしい
 
