@@ -18,12 +18,13 @@ export const GET: APIRoute = async ({ site }) => {
 	const items = posts
 		.map((post) => {
 			const url = new URL(`/posts/${post.id}/`, base).href;
+			const { description } = post.data;
 			return `<item>
         <title>${escapeXml(titleToPlainText(post.data.title))}</title>
         <link>${url}</link>
         <guid isPermaLink="true">${url}</guid>
         <pubDate>${post.data.publishedAt.toUTCString()}</pubDate>
-        <description>${escapeXml(post.data.description)}</description>
+        ${description ? `<description>${escapeXml(description)}</description>` : ''}
       </item>`;
 		})
 		.join('\n');

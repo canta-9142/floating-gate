@@ -61,7 +61,7 @@ function renderPost(data) {
 	return [
 		'---',
 		`title: ${yamlString(data.title)}`,
-		`description: ${yamlString(data.description)}`,
+		...(data.description ? [`description: ${yamlString(data.description)}`] : []),
 		`publishedAt: ${data.publishedAt}`,
 		`updatedAt: ${data.updatedAt}`,
 		`type: ${data.type}`,
@@ -183,7 +183,7 @@ async function collectPost(prompts) {
 
 	return {
 		title: await prompts.required('タイトル'),
-		description: await prompts.required('概要'),
+		description: await prompts.optional('概要（省略可）'),
 		publishedAt: await prompts.date('公開日', today),
 		updatedAt: await prompts.date('更新日', today),
 		type,

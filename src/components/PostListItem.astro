@@ -25,6 +25,6 @@ const Heading = headingLevel === 2 ? 'h2' : 'h3';
 			href={`/posts/${post.id}/`}><TitleText title={post.data.title} /></a
 		>
 	</Heading>
-	<p class="mt-1.5 mb-3 text-site-muted">{post.data.description}</p>
+	{post.data.description && <p class="mt-1.5 mb-3 text-site-muted">{post.data.description}</p>}
 	<TagList tags={post.data.tags} />
 </article>
