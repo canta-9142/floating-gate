@@ -43,13 +43,13 @@ nix run github:canta-9142/line-linux-nix -- launch
 
 英数字に関してはこんな感じ
 
-![レースチームに所属してるわけではないです](../../assets/posts/261206/screenshot_20261206_001703-annotated.png){align="center"}
+![レースチームに所属してるわけではないです](../../assets/posts/261206/screenshot_20261206_001703-annotated.png){align=center}
 
 なんか左に寄ってて見切れちゃってます。
 
 日本語はこんな感じ
 
-![思ってもないことを言わされています](../../assets/posts/261206/screenshot_20261206_005212-annotated.png){align="center"}
+![思ってもないことを言わされています](../../assets/posts/261206/screenshot_20261206_005212-annotated.png){align=center}
 
 明朝体というか宋体というかでキモイです。
 
