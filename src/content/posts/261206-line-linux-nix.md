@@ -37,6 +37,8 @@ nix run github:canta-9142/line-linux-nix -- launch
 
 永続的に追加したい場合は、`packages.x86_64-linux.default` を `environment.systemPackages` または `home.packages` に追加してください。これは LINE のデスクトップエントリーを含みます。
 
+また他に特筆すべき点として、Wine は XWayland で動作するように設定してあります。これは Niri/Umbriel 環境での Wayland 版の動作が芳しくなかったからです。一度試されてみるのも面白いかと思います。
+
 ## LINEのフォントがおかしい
 
 ### 症状
