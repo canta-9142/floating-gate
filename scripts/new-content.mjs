@@ -232,7 +232,7 @@ async function collectProject(prompts) {
 }
 
 function printHelp() {
-	console.log(`使い方: npm run content:new -- [--dry-run]
+	console.log(`使い方: pnpm content:new [--dry-run]
 
 対話形式で Post または Project の Markdown ファイルを生成します。
 

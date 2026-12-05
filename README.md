@@ -17,16 +17,16 @@ nix-direnv のシェル連携を設定したうえで、初回のみ次を実行
 
 ```sh
 direnv allow
-npm ci
+pnpm install --frozen-lockfile
 ```
 
-以降は、このディレクトリに入ると Node.js 22 を含む開発環境が自動で有効に
+以降は、このディレクトリに入ると Node.js 22 と pnpm を含む開発環境が自動で有効に
 なります。direnv を使わずに `nix develop` で入ることもできます。
 
 開発サーバーはバックグラウンドで起動します。
 
 ```sh
-npm run astro -- dev --background
+pnpm astro dev --background
 ```
 
 ## Markdown alerts
