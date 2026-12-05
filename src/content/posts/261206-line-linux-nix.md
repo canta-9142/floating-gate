@@ -1,6 +1,6 @@
 ---
 title: "line-linuxをflakeでパッケージングしました【NixOS】"
-description: "LINEのフォントがおかしい問題への対処方法も含む
+description: "LINEのフォントがおかしい問題への対処方法も含む"
 publishedAt: 2026-12-06
 updatedAt: 2026-12-06
 type: Project
