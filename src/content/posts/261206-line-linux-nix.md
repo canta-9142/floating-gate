@@ -66,3 +66,5 @@ nix run github:canta-9142/line-linux-nix -- launch
 英数字の方は、こちらは同様の事例が見つからなかったのですが、winetricks で tahoma をインストールすることで解決できました。LINE で使われるデフォルトの英数字フォントが Tahoma なようです。
 
 今回の line-linux-nix では、この winetricks のコマンドについても LINE の WINEPREFIX に対して実行するようにしています。
+
+この問題が NixOS 固有のものであるのか、はたまた別の問題なのかはわかりませんが、同じ症状が出ている方にとっては参考になるかと思います。
