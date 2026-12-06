@@ -1,5 +1,5 @@
 ---
-title: "2026年度末版スクロールタイル型WMの情勢【Niri】【Umbriel】"
+title: "2026年12月版スクロールタイル型WMの情勢【Niri】【Umbriel】"
 publishedAt: 2026-12-06
 updatedAt: 2026-12-06
 type: Note
@@ -23,7 +23,7 @@ featured: true
 
 従来のタイル型WM
 
-[hypr.land](https://hyprland.org/)（ホントはGifを貼りたかったが私は持ってないし著作権とかも怖いのでHyprland公式サイトの紹介にとどめておきます。少しスクロールするとデモ動画が出てくるよ）
+[hypr.land](https://hyprland.org/){target=_blank}（ホントはGifを貼りたかったが私は持ってないし著作権とかも怖いのでHyprland公式サイトの紹介にとどめておきます。少しスクロールするとデモ動画が出てくるよ）
 
 一方のスクロールタイル型WM
 
@@ -57,13 +57,13 @@ Niriは成熟したWM、UmbrielはNoctaliaとの組み合わせで化ける可�
 
 ### DMS
 
-[DMS（Dux Modular Shell、旧DankMaterialShell）](https://github.com/duxlabs-dev/dux-shell)は、QuickshellとGoを用いて実装されたデスクトップシェルです。
+[DMS（Dux Modular Shell、旧DankMaterialShell）](https://github.com/duxlabs-dev/dux-shell){target=_blank}は、QuickshellとGoを用いて実装されたデスクトップシェルです。
 
 Niriとの統合が進んでおり、シェルの設定画面からコンポジタ側の設定の一部を変更することもできます。
 
 ### Noctalia
 
-[Noctalia](https://github.com/noctalia-dev/noctalia)もDMSと同様、デスクトップに必要となる各種機能を統合的に提供するシェルです。
+[Noctalia](https://github.com/noctalia-dev/noctalia){target=_blank}もDMSと同様、デスクトップに必要となる各種機能を統合的に提供するシェルです。
 
 従来はDMSと同じくQuickshellを基盤としていましたが、v5ではC++とOpenGL ESによる独自のネイティブランタイムへ移行しました。また、プラグインの実装にはLuauを採用しています。
 
