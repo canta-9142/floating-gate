@@ -57,3 +57,11 @@ Post と Project の本文で GitHub 風の alert 記法を使えます。
 `align=left`・`align=center`・`align=right` で画像を左寄せ・中央寄せ・右寄せにできます。
 画像は独立した行に配置され、文章は回り込みません。`align` 単独でも指定できます。
 未対応の属性や不正な値を含む指定は、そのまま本文に表示されます。
+
+## Markdownリンクを別タブで開く
+
+リンク記法の直後に `{target=_blank}` を付けると、別タブで開きます。
+
+```md
+[Astro ドキュメント](https://docs.astro.build/){target=_blank}
+```
