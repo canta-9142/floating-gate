@@ -15,7 +15,7 @@ featured: true
 
 ## クイックアクセス
 
-[GitHubリポジトリ(https://github.com/canta-9142/line-linux-nix)](https://github.com/canta-9142/line-linux-nix)
+[GitHubリポジトリ(https://github.com/canta-9142/line-linux-nix)](https://github.com/canta-9142/line-linux-nix){target=_blank}
 
 ## 近況？
 
@@ -28,9 +28,9 @@ NixOSを使い始めてから長らく最新リリースは`26.05`のままで�
 
 前に試みたときは半ば諦めてしまったのですが、今回こそはと思いLINEにトライしてみました。
 
-前回からは状況が変わっているようで、新しく GitHub にリポジトリ（[xullul/line-linux](https://github.com/xullul/line-linux)）ができていました。これについては[別の記事](../261213-line-linux/)で解説しています。
+前回からは状況が変わっているようで、新しく GitHub にリポジトリ（[xullul/line-linux](https://github.com/xullul/line-linux){target=_blank}）ができていました。これについては[別の記事](../261213-line-linux/)で解説しています。
 
-今回作成した [line-linux-nix](https://github.com/canta-9142/line-linux-nix) は、`xullul/line-linux` のforkで、flake のみを追加し Nix でパッケージングしたものです。
+今回作成した [line-linux-nix](https://github.com/canta-9142/line-linux-nix){target=_blank} は、`xullul/line-linux` のforkで、flake のみを追加し Nix でパッケージングしたものです。
 
 以下で試せます。
 
@@ -65,7 +65,7 @@ nix run github:canta-9142/line-linux-nix -- launch
 
 これらは Wine に同梱されているフォントが原因みたいです。
 
-日本語の方は、すでに [記事](https://note.com/cammi_wart/n/nb04876c4ec64) などにもある通り、winetricks で cjkfonts をインストールすることで解決できます。
+日本語の方は、すでに [記事](https://note.com/cammi_wart/n/nb04876c4ec64){target=_blank} などにもある通り、winetricks で cjkfonts をインストールすることで解決できます。
 
 英数字の方は、こちらは同様の事例が見つからなかったのですが、winetricks で tahoma をインストールすることで解決できました。LINE で使われるデフォルトの英数字フォントが Tahoma なようです。
 

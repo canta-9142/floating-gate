@@ -29,7 +29,7 @@ Wine付属のDLLは署名がありません！！ピンチ！！！
 
 ## 救世主
 
-[line-linux](https://github.com/xullul/line-linux)は、26.1.x以降のWindows版LINEをWineで動作させるための非公式プロジェクトです。
+[line-linux](https://github.com/xullul/line-linux){target=_blank}は、26.1.x以降のWindows版LINEをWineで動作させるための非公式プロジェクトです。
 
 主な機能としては、
 
