@@ -47,6 +47,7 @@ const projects = (await getSortedProjects()).filter((project) =>
 					publishedAt={post.data.publishedAt}
 					updatedAt={post.data.updatedAt}
 					type={post.data.type}
+					author={post.data.author}
 				/>
 			</div>
 			<div class="mt-3.5"><TagList tags={post.data.tags} /></div>

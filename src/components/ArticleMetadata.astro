@@ -1,17 +1,30 @@
 ---
+import { getEntry, type CollectionEntry } from 'astro:content';
 import { formatDate, postTypeLabels, toDateTime } from '../utils/content';
 
 interface Props {
 	publishedAt: Date;
 	updatedAt: Date;
 	type: keyof typeof postTypeLabels;
+	author?: CollectionEntry<'posts'>['data']['author'];
 }
 
-const { publishedAt, updatedAt, type } = Astro.props;
+const { publishedAt, updatedAt, type, author } = Astro.props;
+const contributor = author ? await getEntry(author) : undefined;
+if (author && !contributor) {
+	throw new Error(`寄稿者「${author.id}」を src/content/authors.json に登録してください。`);
+}
 ---
 
 <p class="m-0 flex flex-wrap gap-x-3.5 gap-y-1 text-[0.82rem] text-site-muted">
 	<span class="font-semibold text-site-accent-strong">{postTypeLabels[type]}</span>
+	{contributor && (
+		<span>
+			寄稿 {contributor.data.url
+				? <a class="underline" href={contributor.data.url}>{contributor.data.name}</a>
+				: contributor.data.name}
+		</span>
+	)}
 	<span>公開 <time datetime={toDateTime(publishedAt)}>{formatDate(publishedAt)}</time></span>
 	<span>更新 <time datetime={toDateTime(updatedAt)}>{formatDate(updatedAt)}</time></span>
 </p>

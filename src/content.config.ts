@@ -1,12 +1,21 @@
 import { defineCollection, reference } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+
+const authors = defineCollection({
+	loader: file('./src/content/authors.json'),
+	schema: z.object({
+		name: z.string().trim().min(1),
+		url: z.url({ protocol: /^https?$/ }).optional(),
+	}),
+});
 
 const posts = defineCollection({
 	loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/posts' }),
 	schema: z.object({
 		title: z.string().min(1),
 		description: z.string().min(1).optional(),
+		author: reference('authors').optional(),
 		publishedAt: z.coerce.date(),
 		updatedAt: z.coerce.date(),
 		type: z.enum(['Project', 'Log', 'Note', 'Essay']),
@@ -38,4 +47,4 @@ const projects = defineCollection({
 	}),
 });
 
-export const collections = { posts, projects };
+export const collections = { authors, posts, projects };

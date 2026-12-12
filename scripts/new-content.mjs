@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 
-import { access, mkdir, writeFile } from 'node:fs/promises';
+import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
 import { createInterface } from 'node:readline/promises';
@@ -62,6 +62,7 @@ function renderPost(data) {
 		'---',
 		`title: ${yamlString(data.title)}`,
 		...(data.description ? [`description: ${yamlString(data.description)}`] : []),
+		...(data.author ? [`author: ${yamlString(data.author)}`] : []),
 		`publishedAt: ${data.publishedAt}`,
 		`updatedAt: ${data.updatedAt}`,
 		`type: ${data.type}`,
@@ -180,10 +181,19 @@ function createPrompts(readline) {
 async function collectPost(prompts) {
 	const today = localDateString();
 	const type = await prompts.choice('記事の種類を選んでください', postTypes, 2);
+	const authors = JSON.parse(await readFile(path.join(contentRoot, 'authors.json'), 'utf8'));
+	const authorChoices = Object.entries(authors).map(([id, { name }]) => ({
+		label: `${name}（${id}）`,
+		value: id,
+	}));
+	const author = authorChoices.length
+		? await prompts.choice('寄稿者を選んでください（通常記事は未設定）', authorChoices, -1, true)
+		: undefined;
 
 	return {
 		title: await prompts.required('タイトル'),
 		description: await prompts.optional('概要（省略可）'),
+		author: author?.value,
 		publishedAt: await prompts.date('公開日', today),
 		updatedAt: await prompts.date('更新日', today),
 		type,

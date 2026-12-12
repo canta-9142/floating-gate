@@ -29,6 +29,22 @@ pnpm install --frozen-lockfile
 pnpm astro dev --background
 ```
 
+## 寄稿記事
+
+`src/content/authors.json` に著者IDと表示名を登録します。`url` には任意でプロフィールのURLを指定できます。
+
+```json
+{
+  "guest-handle": {
+    "name": "寄稿者の表示名",
+    "url": "https://example.com/"
+  }
+}
+```
+
+寄稿記事の frontmatter に `author: guest-handle` を指定すると、記事ページと一覧に署名が表示されます。
+`pnpm content:new` でも登録済みの寄稿者を選べます。通常の記事では `author` を省略します。
+
 ## Markdown alerts
 
 Post と Project の本文で GitHub 風の alert 記法を使えます。
