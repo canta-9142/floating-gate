@@ -32,7 +32,7 @@ TCP/IP のパケット配送から着想を得た展示用ゲームで、外周 
 
 | 構成要素 | 技術等 | 役割 |
 |---|---|---|
-| ゲームサーバー | Go、net/http、SQLite、Radxa ROCK 3B（使用機器） | パケット生成・転送、得点、ラウンド進行、機器割当、記録保存 |
+| ゲームサーバー | Radxa ROCK 3B、Go、net/http、SQLite | パケット生成・転送、得点、ラウンド進行、機器割当、記録保存 |
 | プレイヤー筐体 ×8 | ESP32-S3、ST7796S、Arduino C++、FreeRTOS、LovyanGFX、ArduinoJson 7 | 4ボタンの入力、ST7796S液晶へのキュー・残り時間・結果表示 |
 | LED制御基板 ×7 | ESP32-C3、Arduino C++、Adafruit NeoPixel | WS2812Bテープ24経路の転送演出、Botの混雑表示 |
 | Web管理画面 | HTML、CSS、JavaScript、Go embed | 運転開始・停止、筐体の受付切替、機器の割当・交換・確認、スコア閲覧 |
