@@ -7,14 +7,13 @@ import { PROFILE } from '../config';
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="About" description="Floating-Gate.com と、このブログを書いている人について。">
+<Layout title="About" description="Floating-Gate.comおよび著者について">
 	<ContentColumn>
 	<article>
 		<header class="mb-12 max-w-(--measure)">
 			<h1 class="mt-0 mb-3 text-[clamp(2rem,6vw,3rem)] leading-[1.15] font-semibold tracking-[-0.035em]">
 				About
 			</h1>
-			<p class="m-0 text-[1.075rem] text-site-muted">このブログと、書いている人について。</p>
 		</header>
 
 		<div class="prose">
@@ -24,12 +23,11 @@ import Layout from '../layouts/Layout.astro';
 			<h2>このブログについて</h2>
 			<p>「floating gate」とは、フラッシュメモリに使われている「浮遊ゲートMOSFET(FGMOS)」と、単純に「門」みたいな意味(語彙力)とのダブルミーニングになっています。</p>
 			<p>FGMOSのように記録を溜め込みつつ、かつみなさんと繋がるための門にしていきたいというような思いが込められています。</p>
-			<p>私はデジタルデトックスの観点からTwitterをほとんど動かしていないので、そのようなつぶやきの場としても使用する予定です。</p>
+			<p>Twitterをほとんど動かしていないので、そのようなつぶやきの場としても使用する予定です。</p>
 
 			<h2>使用技術</h2>
-			<p>ブログ本体にはAstroを使用しています。ソースコードは<a href="https://forgejo.floating-gate.com">こちら</a>から。</p>
-			<p>上記のリポジトリおよびこのブログ本体も含めて自宅のサーバーから配信されています。</p>
-			<p>詳しくはソースコードを見てもらえばわかると思いますが、その話もいつかちゃんとやりたいですね。</p>
+			<p>ブログ本体にはAstroを使用しています。ソースコードは<a href="https://git.floating-gate.com/jinji/floating-gate">こちら</a>から。</p>
+			<p>上記のリポジトリおよびこのブログ本体も含めて自宅のサーバーから Cloudflare Tunnel というプロキシを介して配信されています。</p>
 
 			<h2>外部リンク</h2>
 			<ul class="m-0 grid list-none grid-cols-1 gap-4 p-0 sm:grid-cols-2">

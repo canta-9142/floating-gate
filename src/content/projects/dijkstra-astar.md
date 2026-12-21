@@ -18,4 +18,4 @@ featured: false
 
 自動迷路生成機能もあります。
 
-[アプリを開く](https://floating-gate.com/projects/dijkstra-astar/app)
+[アプリを開く](https://floating-gate.com/projects/dijkstra-astar/app){target=_blank}
