@@ -127,6 +127,11 @@
 		@apply ps-6;
 	}
 
+	.prose li > ul,
+	.prose li > ol {
+		@apply my-0;
+	}
+
 	.prose ul {
 		@apply list-disc;
 	}
