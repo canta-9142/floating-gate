@@ -1,3 +1,44 @@
 <div class="prose">
 	<slot />
 </div>
+
+<script>
+	const diagrams = document.querySelectorAll<HTMLElement>(
+		'.prose pre[data-language="mermaid"] > code, .prose pre > code.language-mermaid',
+	);
+
+	if (diagrams.length > 0) {
+		const { default: mermaid } = await import('mermaid');
+		const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+		mermaid.initialize({
+			startOnLoad: false,
+			theme: dark ? 'dark' : 'neutral',
+			flowchart: { useMaxWidth: false },
+			suppressErrorRendering: true,
+		});
+
+		for (const [index, code] of diagrams.entries()) {
+			try {
+				const { svg } = await mermaid.render(`mermaid-diagram-${index}`, code.textContent ?? '');
+				const diagram = document.createElement('div');
+				diagram.className = 'mermaid-diagram';
+				diagram.tabIndex = 0;
+				diagram.innerHTML = svg;
+				code.parentElement?.replaceWith(diagram);
+			} catch (error) {
+				console.warn('Mermaid diagram could not be rendered.', error);
+			}
+		}
+	}
+</script>
+
+<style>
+	.prose :global(.mermaid-diagram) {
+		max-width: 100%;
+		overflow-x: auto;
+	}
+
+	.prose :global(.mermaid-diagram > svg) {
+		max-width: none;
+	}
+</style>
