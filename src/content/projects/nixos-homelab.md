@@ -42,7 +42,7 @@ featured: true
   - Corosync / Pacemaker による 3 投票ノード構成
   - Diskless SBD (STONITH Block Device) によるフェイルオーバー制御
   - DRBD による Forgejo データの同期
-- デプロイと検証: [deploy-rs](https://github.com/serokell/deploy-rs){target=_blank} および当構成専用スクリプト `ha-deploy`
+- デプロイと検証: [deploy-rs](https://github.com/serokell/deploy-rs){target=_blank} および当構成専用スクリプト `ha-ctl`
 - ARM64 ボード対応
   - aarch64カーネルをRyzenからクロスビルド
   - ファン制御・RJ45ポートのLED制御などのボード固有機能
