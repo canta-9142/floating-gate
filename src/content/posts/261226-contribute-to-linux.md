@@ -156,3 +156,9 @@ Nixの宣言的な構成管理は、このように実験条件を統一した�
 クリスマスにSBCのカーネルを何度もビルドすることになるとは思っていませんでしたが、結果的には良い経験になりました。
 
 めちゃくちゃ理想を言えばサーバーなどで利用しているソフトウェアにどんなコミットが入ってきているかは日頃から追いかけておくべきなんですけどね〜
+
+あと自分の名前が入るというのはなかなか感慨深い...
+
+[該当パッチ](https://kernel.googlesource.com/pub/scm/linux/kernel/git/stable/stable-queue/+/refs/heads/master/queue-7.3/revert-arm64-dts-allwinner-a523-drop-the-pa-gpio-int.patch?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAac4YQ7KlguLN9TSeQzK0E8tfIcx1a6T0O7YuIcWiFCRuWbm4u66LPqGfqWGLA_aem_XabkcsqU4AF7fyvwuyg9uw){target=_blank}
+
+![にこにこ](../../assets/posts/261226/screenshot_20261226_212809-region.png){align=center}
